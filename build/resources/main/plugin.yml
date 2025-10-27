@@ -1,0 +1,11 @@
+name: delta_force_core
+version: '1.0-SNAPSHOT'
+main: org.example1.delta_force_core.Delta_force_core
+api-version: '1.21'
+authors: [ PacketJuzi & AquaVase ]
+description: Deltaforce
+commands:
+  Deltaforce:
+    description: "Deltaforce"
+    permission: Deltaforce.admin
+    aliases: df
